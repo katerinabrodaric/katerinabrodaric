@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Katerina 👋
 
-<!--
-**katerinabrodaric/katerinabrodaric** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Built for me first. Refined for you.**
 
-Here are some ideas to get you started:
+Let's turn an 8-hour workday into one hour.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I think in flowcharts, obsess over efficiency, and optimize before I execute.
+
+I built AI agents, automations, and systems for growth, go-to-market, commercialization, sales, digital marketing, and business operations.
+
+Informed by enterprise experience, designed for startups and mid-sized businesses, and proven in my own professional workflows.
+
+Some are built for individuals looking to work smarter. Others are designed for company-wide implementation with Claude Team, enabling shared skills, automations, and workflows.
+
+### Growth & Marketing Systems Architect
+I'm not a software developer by trade. 
